@@ -1,6 +1,6 @@
 # jortt-rs
 
-A Rust client library for the [Jortt API](https://api.jortt.nl/swagger/v2/index.html).
+A Rust client library for the [Jortt API](https://developer.jortt.nl).
 
 This client is automatically generated from the Jortt OpenAPI specification using [progenitor](https://github.com/oxidecomputer/progenitor).
 
@@ -37,7 +37,7 @@ use jortt_client::Client;
 #[tokio::main]
 async fn main() {
     let client = Client::new("https://api.jortt.nl");
-    
+
     // Use the client to interact with the Jortt API
     // Note: You will need to handle authentication via ClientHooks or headers
 }
